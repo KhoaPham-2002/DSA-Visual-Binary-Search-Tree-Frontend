@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Create A Binary Search Tree</title>
+  <link rel="stylesheet" href="Visual-Binary-Search-Tree.css" />
+</head>
+<body>
+
+  <h1>Create A Binary Search Tree</h1>
+
+  <form id="bstForm">
+    <label for="numbers">Enter numbers here separated by commas:</label><br />
+    <input type="text" id="numbers" placeholder="e.g. 5,3,8,1,4" required /><br />
+
+    <label>
+      <input type="checkbox" id="balancedTree" />
+      Convert to Balanced Tree
+    </label><br />
+
+    <button type="submit">SUBMIT HERE</button>
+  </form>
+
+  <div id="treeResult" class="hidden">
+    <h2>Generated Tree:</h2>
+    <pre id="treeJson"></pre>
+  </div>
+
+  <button id="showPreviousBtn">SHOW PREVIOUS</button>
+
+  <div id="previousTrees" class="hidden">
+    <h2>Previous Trees:</h2>
+    <pre id="previousTreesJson"></pre>
+    <button id="backToInputBtn">Back to Input</button>
+  </div>
+
+  <script src="Visual-Binary-Search-Tree.js"></script>
+</body>
+</html>
